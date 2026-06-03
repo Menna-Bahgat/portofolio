@@ -6,7 +6,7 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed top-2 left-1/2 nav-header transform -translate-x-1/2  w-[60%] rounded-full shadow-md z-50 bg-[#002455]">
+    <nav className="fixed top-0 left-1/2 nav-header transform -translate-x-1/2  w-[60%] rounded-full shadow-md z-50 bg-[#002455]">
       <div className="mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between md:justify-center h-16 items-center">
 
@@ -15,10 +15,10 @@ const Navbar = () => {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-6 items-center">
-            <a href="#home" className="text-white nav-links font-semibold transition-all hover:text-orange-400">Home</a>
-            <a href="#about" className="text-white nav-links font-semibold transition-all hover:text-orange-400">About</a>
-            <a href="#skills" className="text-white nav-links font-semibold transition-all hover:text-orange-400">Skills</a>
-            <a href="#Projects" className="text-white nav-links font-semibold transition-all hover:text-orange-400">Projects</a>
+            <a href="#home" className="text-white nav-links font-semibold  hover:text-orange-400 ">Home</a>
+            <a href="#about" className="text-white nav-links font-semibold hover:text-orange-400">About</a>
+            <a href="#skills" className="text-white nav-links font-semibold hover:text-orange-400">Skills</a>
+            <a href="#Projects" className="text-white nav-links font-semibold hover:text-orange-400">Projects</a>
           </div>
 
           {/* Mobile Toggle */}

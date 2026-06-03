@@ -43,7 +43,7 @@ body {
   padding: 10px 15px;
   border-radius: 30px;
   background: #ffffff;
-    transition: all 0.2s ease; /* ← هنا حطيتي transition لكل حاجة */
+  transition: all 0.2s ease; /* ← هنا حطيتي transition لكل حاجة */
 
 background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 101, 0, 1) 0%, rgba(255, 162, 57, 1) 72%);
 }

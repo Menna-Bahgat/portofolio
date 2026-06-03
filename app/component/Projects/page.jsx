@@ -6,6 +6,14 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "ERP system",
+    desc: "A modern ERP system UI designed to streamline business operations, featuring intuitive dashboards, and a clean user experience built for efficiency and scalability.",
+    tags: ["Next", "Tailwind CSS", "primereact"],
+    image: "/Enova.png",
+    codeLink: "https://github.com/Menna-Bahgat/Enova-system.git",
+    demoLink: "https://enova-system.vercel.app/",
+  },
+  {
     title: "AI Mentor Platform",
     desc: "A modern UI design for an AI mentorship platform featuring a clean chat interface, authentication screens, and responsive layout.",
     tags: ["React", "CSS", "React Bootstrap"],
@@ -52,7 +60,7 @@ const Projects = () => {
   return (
     <section
       id="Projects"
-      className="pt-24 pb-10 "
+      className="pt-24 "
       style={{ width: "95%", margin: "auto" }}
     >
       {/* Title */}
